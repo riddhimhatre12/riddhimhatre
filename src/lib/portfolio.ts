@@ -1,6 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import * as fs from "fs/promises";
 import * as path from "path";
+import portfolioJson from "@/data/portfolio.json";
 
 // Define TypeScript interfaces for our data structure
 export interface HeroData {
@@ -122,9 +123,8 @@ export const getPortfolioData = createServerFn({ method: "GET" }).handler(async 
   try {
     const fileContent = await fs.readFile(filePath, "utf-8");
     return JSON.parse(fileContent) as PortfolioData;
-  } catch (error) {
-    console.error("Error reading portfolio data:", error);
-    throw new Error("Failed to load portfolio data");
+  } catch {
+    return portfolioJson as PortfolioData;
   }
 });
 
