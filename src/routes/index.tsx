@@ -625,6 +625,11 @@ function Skills() {
 
   const certs = [
     {
+      title: "Manual Testing & QA Training",
+      provider: "QSpiders",
+      status: "Completed",
+    },
+    {
       title: "Data Analytics Internship",
       provider: "BizTech IT Solutions",
       status: "Completed",
@@ -632,14 +637,9 @@ function Skills() {
       certId: "#PC-F16833",
     },
     {
-      title: "BSc in Information Technology",
+      title: "M.Sc. IT (Pursuing) & B.Sc. IT",
       provider: "Mumbai University",
-      status: "Graduated",
-    },
-    {
-      title: "Manual Testing Certification",
-      provider: "QSpiders",
-      status: "Completed",
+      status: "CGPA 8.9 / 8.0",
     },
   ];
 
@@ -837,15 +837,17 @@ function Skills() {
     },
   ];
 
+  const skillGroups = data.skills || [];
+
   return (
     <section
       id="skills"
-      className="px-6 md:px-16 py-6 lg:py-10 min-h-screen lg:h-screen flex flex-col justify-center scroll-mt-0 bg-white rounded-[2rem] md:rounded-[2.5rem] overflow-hidden"
+      className="px-6 md:px-16 py-10 lg:py-14 min-h-screen flex flex-col justify-center scroll-mt-0 bg-white rounded-[2rem] md:rounded-[2.5rem] overflow-hidden"
     >
       <CertificateModal isOpen={showCertModal} onClose={() => setShowCertModal(false)} />
       <div className="max-w-6xl mx-auto w-full flex flex-col justify-center">
         <Reveal>
-          <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl tracking-tight mb-8 lg:mb-12 text-black font-extrabold leading-none">
+          <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl tracking-tight mb-8 lg:mb-10 text-black font-extrabold leading-none">
             SKILLS &<br />
             CERTIFICATES
           </h2>
@@ -853,10 +855,12 @@ function Skills() {
 
         <div className="grid md:grid-cols-12 gap-8 md:gap-12 items-center">
           {/* Left Column: Certifications */}
-          <div className="md:col-span-5 space-y-6 md:space-y-8 flex flex-col justify-center">
+          <div className="md:col-span-5 space-y-6 md:space-y-7 flex flex-col justify-center">
             {certs.map((cert, i) => (
               <Reveal key={cert.title} delay={i * 0.1}>
-                <div
+                <motion.div
+                  whileHover={{ x: 6 }}
+                  transition={{ type: "spring", stiffness: 320, damping: 22 }}
                   className={`flex gap-4 sm:gap-5 items-center ${"hasCertificate" in cert ? "cursor-pointer group" : ""}`}
                   onClick={() => "hasCertificate" in cert && setShowCertModal(true)}
                 >
@@ -874,21 +878,26 @@ function Skills() {
                       )}
                     </span>
                   </h4>
-                </div>
+                </motion.div>
               </Reveal>
             ))}
           </div>
 
           {/* Right Column: Tools Grid */}
-          <div className="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4 md:gap-5 mt-6 md:mt-0">
+          <div className="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4 md:gap-5 mt-4 md:mt-0">
             {tools.map((tool, i) => (
               <Reveal key={tool.name} delay={i * 0.05}>
-                <div className="bg-[#f4f5f5] hover:bg-[#ebebeb] hover:scale-[1.04] transition-all py-4 px-3.5 sm:py-5 sm:px-4 rounded-2xl flex items-center justify-center gap-3 cursor-default select-none shadow-sm min-h-[68px] sm:min-h-[76px]">
+                <motion.div
+                  whileHover={{ y: -4, scale: 1.04 }}
+                  whileTap={{ scale: 0.97 }}
+                  transition={{ type: "spring", stiffness: 350, damping: 20 }}
+                  className="bg-[#f4f5f5] hover:bg-[#ebebeb] transition-colors py-4 px-3.5 sm:py-5 sm:px-4 rounded-2xl flex items-center justify-center gap-3 cursor-default select-none shadow-sm min-h-[68px] sm:min-h-[76px]"
+                >
                   {tool.icon}
                   <span className="font-sans font-extrabold text-sm sm:text-base md:text-lg text-neutral-900 leading-none tracking-tight">
                     {tool.name}
                   </span>
-                </div>
+                </motion.div>
               </Reveal>
             ))}
           </div>
@@ -955,7 +964,7 @@ function Projects() {
           </span>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-12 sm:gap-6 md:gap-12 justify-center">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 justify-center items-start">
           {projectsList.map((p: ProjectItem, i: number) => (
             <Reveal key={p.key} delay={i * 0.15}>
               <a href={`#${p.key}`} className="group block text-center">
@@ -1015,8 +1024,7 @@ function CaseStudy({
   return (
     <section
       id={id}
-      className="px-6 md:px-12 py-10 lg:py-16 min-h-screen flex flex-col justify-center scroll-mt-6"
-      style={{ backgroundColor: color || "#f0efeb" }}
+      className="px-6 md:px-12 py-10 lg:py-16 min-h-screen flex flex-col justify-center scroll-mt-6 rounded-[2rem] md:rounded-[2.5rem] overflow-hidden my-4 sm:my-6 md:my-10 shadow-sm bg-white"
     >
       <div className="max-w-7xl mx-auto w-full">
         <Reveal className="text-center mb-6 lg:mb-8">
@@ -1146,7 +1154,7 @@ function Contact() {
   return (
     <section
       id="contact"
-      className="relative w-full py-6 lg:py-8 min-h-screen lg:h-screen flex flex-col justify-between items-center bg-[#f2f1ed] font-sans scroll-mt-0 overflow-hidden rounded-[2rem] md:rounded-[2.5rem]"
+      className="relative w-full py-10 lg:py-14 min-h-screen flex flex-col justify-center gap-6 md:gap-8 items-center bg-white font-sans scroll-mt-0 overflow-hidden rounded-[2rem] md:rounded-[2.5rem] my-4 sm:my-6 md:my-10 shadow-sm"
     >
       {/* Top Social Icons Bar (GitHub, Instagram, LinkedIn - Exact Match to Screenshot) */}
       <Reveal>
@@ -1500,7 +1508,7 @@ function ExperienceAndEducation() {
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 exit={{ opacity: 0, y: -15, scale: 0.98 }}
                 transition={{ duration: 0.35, ease: "easeOut" }}
-                className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 items-stretch w-full"
+                className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6 items-stretch w-full max-w-3xl mx-auto"
               >
                 {education.map((edu: EducationItem, i: number) => {
                   const isDegree = i === 0;
@@ -2033,7 +2041,9 @@ function ExerCoachMobileProject() {
 
 function Index() {
   const data = Route.useLoaderData();
-  const caseStudies = (data.caseStudies || []).filter((cs: CaseStudyItem) => cs.id !== "exercoach");
+  const caseStudies = (data.caseStudies || []).filter(
+    (cs: CaseStudyItem) => cs.id !== "exercoach" && cs.id !== "exercoachgym",
+  );
 
   return (
     <div className="min-h-screen bg-[#f0efeb] text-[#111111] font-sans overflow-x-hidden flex flex-col relative">

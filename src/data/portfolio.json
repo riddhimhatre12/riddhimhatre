@@ -9,8 +9,8 @@
     "portraitCutout": "portraitCutout",
     "portrait": "portrait",
     "bioParagraphs": [
-      "I am a Bachelor of Science in Information Technology graduate from the University of Mumbai, seeking an entry-level role in SQL, Web Development, Java, or Manual Testing to apply my technical skills and grow professionally.",
-      "Highly adaptable, quick to learn, and details-oriented, I enjoy building clean web interfaces, writing structured SQL queries, creating interactive Power BI dashboards, and ensuring software quality through meticulous testing."
+      "Final-semester M.Sc. IT student (graduating 2027, CGPA 8.9) with hands-on experience across full-stack web development (React, TypeScript, Convex), manual QA testing (SDLC/STLC, JIRA, RTM), and SQL/data analytics (Power BI, Excel).",
+      "Adaptable problem-solver ready for software, QA, or data roles—combining clean UI engineering, structured SQL validation, and meticulous end-to-end testing."
     ],
     "contact": {
       "email": "riddhimhatre2004@gmail.com",
@@ -20,70 +20,84 @@
       "linkedin": "https://www.linkedin.com/in/riddhi-mhatre-909529342/"
     }
   },
-  "skillsTitle": "A toolkit for building reliable software & data insights.",
-  "skillsSubtitle": "Foundation in web technology, SQL databases, Power BI analytics, Java programming, and software testing methodologies.",
+  "skillsTitle": "A toolkit for building reliable software, QA & data insights.",
+  "skillsSubtitle": "Full-stack web development, manual QA & testing, SQL databases, and BI analytics.",
   "skills": [
     {
       "num": "01",
-      "title": "Data & Analytics",
-      "icon": "DatabaseIcon",
+      "title": "Web & Frontend Development",
+      "icon": "CodeIcon",
       "skills": [
-        "Power BI",
-        "SQL",
-        "MySQL",
-        "DAX",
-        "Data Modeling",
-        "Excel"
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Bootstrap",
+        "Responsive UI",
+        "Cross-Browser Compatibility"
       ],
       "span": "md:col-span-3"
     },
     {
       "num": "02",
-      "title": "Web Technology",
-      "icon": "CodeIcon",
+      "title": "Backend, Auth & Databases",
+      "icon": "ServerIcon",
       "skills": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Bootstrap",
-        "React Basics"
+        "SQL (Queries, Joins, Aggregations)",
+        "Data Validation",
+        "Integrity Checks",
+        "Convex",
+        "JWT",
+        "Google OAuth",
+        "RBAC"
       ],
       "span": "md:col-span-3"
     },
     {
       "num": "03",
-      "title": "Testing & QA",
+      "title": "QA & Manual Testing",
       "icon": "WrenchIcon",
       "skills": [
-        "Manual Testing",
+        "SDLC",
         "STLC",
-        "Test Cases Design",
-        "Bug Tracking"
+        "Agile / Scrum",
+        "Smoke & Sanity",
+        "Functional & Regression",
+        "UAT",
+        "RTM",
+        "BVA",
+        "Equivalence Partitioning"
       ],
       "span": "md:col-span-2"
     },
     {
       "num": "04",
-      "title": "Languages",
-      "icon": "ServerIcon",
+      "title": "Data Analytics & BI",
+      "icon": "DatabaseIcon",
       "skills": [
-        "Java (Basics)",
-        "SQL",
-        "Python (Basic OCR)"
+        "Power BI",
+        "MS Excel",
+        "Data Cleaning",
+        "Reconciliation",
+        "Pivot Tables",
+        "Data Auditing & Reporting"
       ],
       "span": "md:col-span-2"
     },
     {
       "num": "05",
-      "title": "Tools",
+      "title": "Tools & APIs",
       "icon": "ErpIcon",
       "skills": [
+        "JIRA",
+        "Bugzilla",
+        "Postman (REST APIs)",
+        "Chrome DevTools",
         "Git",
         "GitHub",
-        "MS Excel",
-        "MS Word",
-        "Postman",
-        "Power BI Desktop"
+        "Tesseract OCR",
+        "Render"
       ],
       "span": "md:col-span-2"
     }
@@ -93,56 +107,54 @@
   "educationSub": "EDUCATION",
   "experience": [
     {
+      "type": "Freelance",
+      "title": "Freelance Web Developer & QA Tester",
+      "company": "Self-Employed (Palghar / Mumbai)",
+      "period": "Present",
+      "description": "Designed, built, and tested responsive client websites (including exercoachgym.com) across desktop and mobile viewports. Executed end-to-end manual QA across enquiry forms, Google Maps embeds, and WhatsApp links, and verified domain routing, SSL setup, and hosting stability before go-live."
+    },
+    {
       "type": "Internship",
       "title": "Data Analytics Intern",
       "company": "BizTech IT Solutions (Remote)",
-      "period": "27 Apr 2026 - 26 May 2026",
+      "period": "April 2026 - May 2026",
       "certificateId": "#PC-F16833",
-      "description": "Successfully completed a one-month internship in Data Analytics at BizTech IT Solutions. Built interactive Power BI dashboards for Retail Sales, Healthcare Analytics, and Consumer Shopping Trends to enable data-driven business decisions."
-    },
-    {
-      "type": "1 Year Course",
-      "title": "Manual Testing Course",
-      "company": "QSpiders Vasai-Virar",
-      "period": "1 Year Course",
-      "description": "Completed an intensive 1-year manual testing course covering software testing life cycle (STLC), bug reporting, test execution, and test case design methodologies."
+      "description": "Audited raw datasets for missing records, schema mismatches, and duplicates; reconciled report metrics against source tables using SQL queries and joins. Documented data anomalies and validation findings in Excel and supported BI reporting workflows."
     }
   ],
   "education": [
     {
-      "title": "Bachelor of Science in Information Technology",
-      "school": "University of Mumbai",
-      "period": "Apr 2025",
-      "description": "Focused on databases, software engineering, programming methodologies, data analytics, and web technologies.",
+      "title": "Master of Science (M.Sc.) in Information Technology (Pursuing)",
+      "school": "Sonopant Dandekar College, Palghar | University of Mumbai",
+      "period": "2025 - 2027 (Expected)",
+      "description": "Final Year (1 Semester Remaining) with Current CGPA: 8.9. Focused on full-stack web development, advanced databases, software testing, and data analytics.",
       "highlights": [
+        "CGPA: 8.9",
+        "Final Year",
+        "Full-Stack Web",
+        "Data Analytics"
+      ]
+    },
+    {
+      "title": "Bachelor of Science (B.Sc.) in Information Technology",
+      "school": "Sonopant Dandekar College, Palghar | University of Mumbai",
+      "period": "2022 - 2025",
+      "description": "Graduated with CGPA: 8.0. Focused on databases, software engineering, programming methodologies, data analytics, and web technologies.",
+      "highlights": [
+        "CGPA: 8.0",
         "Databases",
         "Software Eng.",
         "Web Tech",
-        "Data Analytics",
         "SQL"
       ]
-    },
-    {
-      "title": "Higher Secondary Certificate (H.S.C)",
-      "school": "Sonopant Dandekar College, Palghar",
-      "period": "Mar 2022",
-      "description": "Completed Higher Secondary education in Science stream with focus on Physics, Mathematics, and Computer Science foundation.",
-      "highlights": [
-        "Science Stream",
-        "Mathematics",
-        "Physics & Chem",
-        "Computer Basics"
-      ]
-    },
-    {
-      "title": "Secondary School Certificate (S.S.C)",
-      "school": "Tarapur Vidya Mandir, Boisar",
-      "period": "Mar 2020",
-      "description": "Completed secondary education with strong academic foundation in Mathematics, General Science, and English."
     }
   ],
   "projectsTitle": "PROJECTS",
   "projects": [
+    {
+      "key": "omniflow",
+      "name": "OMNIFLOW"
+    },
     {
       "key": "exercoach",
       "name": "EXER COACH GYM"
@@ -157,6 +169,32 @@
     }
   ],
   "caseStudies": [
+    {
+      "id": "omniflow",
+      "title": "OMNIFLOW - MULTI-WORKSPACE SAAS PLATFORM",
+      "client": "Personal Project (omniflow-one.vercel.app)",
+      "industry": "Business Automation & SaaS",
+      "location": "Remote",
+      "platforms": "React 19, TypeScript, Convex, JWT, Google OAuth, RBAC",
+      "goal": "Provide a unified business automation platform that helps companies manage customers, leads, communication, sales, and repetitive workflows from one place instead of multiple applications.",
+      "approach": "Built with React 19, TypeScript, and Convex featuring JWT and Google OAuth login, custom role-based access control (RBAC), and real-time audit feeds. Automates end-to-end workflows—such as saving customer enquiries, sending follow-up messages, booking visits, and dispatching appointment reminders—while validating unauthorized request blocking and HTTP status responses via Chrome DevTools.",
+      "stats": [
+        {
+          "n": "RBAC",
+          "l": "Custom Role Builder"
+        },
+        {
+          "n": "JWT + OAuth",
+          "l": "Secure Auth"
+        },
+        {
+          "n": "Real-Time",
+          "l": "Audit Feeds"
+        }
+      ],
+      "color": "#f0efeb",
+      "image": "dashboard"
+    },
     {
       "id": "exercoachgym",
       "title": "EXER COACH GYM",
